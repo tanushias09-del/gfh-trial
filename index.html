@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#641b25" />
+  <meta name="description" content="Order fresh chole bhature, parathas and homestyle vegetarian meals from Golu Food Hub near Tehkhand, Okhla Phase 1." />
+  <title>Golu Food Hub | Fresh Veg Food Delivery in Okhla</title>
+  <link rel="icon" href="assets/gfh-logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Golu Food Hub home">
+      <img src="assets/gfh-logo.png" alt="Golu Food Hub logo" />
+      <span><strong>Golu Food Hub</strong><small>Desi taste, dil se</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#menu">Menu</a><a href="#offers">Offers</a><a href="#about">About</a><a href="#track">Track order</a>
+    </nav>
+    <button class="cart-button" id="cartOpen" type="button" aria-label="Open cart">
+      <span>My Cart</span><b id="headerCount">0</b>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-watermark" src="assets/gfh-logo.png" alt="" aria-hidden="true" />
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span>Fresh • Pure Veg • Made to Order</p>
+        <h1>Har plate mein<br><em>ghar wala swaad.</em></h1>
+        <p class="hero-text">Okhla aur aas-paas ke liye garma-garam desi meals, freshly prepared and packed with care.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#menu">Order your meal <span>→</span></a>
+          <a class="text-button" href="#menu">Explore full menu</a>
+        </div>
+        <div class="hero-stats">
+          <span><strong>11</strong><small>Fresh dishes</small></span>
+          <span><strong>8–9 km</strong><small>Delivery range</small></span>
+          <span><strong>₹79</strong><small>Meals from</small></span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-ring ring-one"></div><div class="hero-ring ring-two"></div>
+        <img class="food-hero" src="assets/rajwada-food-hero.png" alt="Fresh chole bhature and paratha platter" />
+        <div class="offer-stamp"><small>FREE DELIVERY</small><strong>₹299+</strong><span>on every order</span></div>
+        <div class="fresh-card"><b>Cooked fresh</b><span>Only after you order</span></div>
+      </div>
+    </section>
+
+    <section class="service-strip" aria-label="Service highlights">
+      <div><b>01</b><span><strong>Freshly prepared</strong><small>No pre-cooked meals</small></span></div>
+      <div><b>02</b><span><strong>Fast local delivery</strong><small>Within 8–9 km</small></span></div>
+      <div><b>03</b><span><strong>Easy payment</strong><small>COD or UPI on delivery</small></span></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span>Our signature menu</p><h2>Choose your <em>favourite.</em></h2></div>
+        <p>Simple, satisfying North Indian food made for everyday cravings.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter menu">
+        <button class="active" type="button" data-category="All">All</button>
+        <button type="button" data-category="Meals">Meals</button>
+        <button type="button" data-category="Paratha Specials">Paratha Specials</button>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section class="offer-section" id="offers">
+      <img class="offer-watermark" src="assets/gfh-logo.png" alt="" aria-hidden="true" />
+      <div><p class="eyebrow light"><span></span>Today&apos;s warm welcome</p><h2>Good food, better value.</h2><p>Add your favourites worth ₹299 and delivery is on us.</p></div>
+      <a class="cream-button" href="#menu">Build your order <span>→</span></a>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-card">
+        <p class="eyebrow"><span></span>About Golu Food Hub</p>
+        <h2>Local kitchen.<br><em>Honest flavours.</em></h2>
+        <p>We serve freshly prepared vegetarian meals around Tehkhand, Okhla Phase 1, near ESIC Hospital. Each order is cooked with familiar spices and homestyle care.</p>
+      </div>
+      <div class="location-card"><span class="map-pin">⌖</span><h3>Delivery area</h3><p>Okhla • Tehkhand • nearby areas within 8–9 km</p><a href="#menu">See the menu →</a></div>
+    </section>
+
+    <section class="track-section" id="track">
+      <div><p class="eyebrow light"><span></span>Quick tracking</p><h2>Where&apos;s my order?</h2><p>Enter the order ID you received after checkout.</p></div>
+      <form id="trackForm">
+        <input id="trackInput" placeholder="Example: GFH-1234" aria-label="Order ID" required />
+        <button type="submit">Track order</button>
+        <output id="trackOutput"></output>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home"><img src="assets/gfh-logo.png" alt=""><span><strong>Golu Food Hub</strong><small>Desi taste, dil se</small></span></a>
+    <p>Fresh vegetarian food delivered around Okhla.</p>
+    <div><a href="#menu">Menu</a><a href="#about">About</a><a href="#track">Track</a></div>
+    <small>© 2026 Golu Food Hub. All rights reserved.</small>
+  </footer>
+
+  <div class="scrim" id="scrim"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-heading"><div><p>Your order</p><h2>My Cart</h2></div><button id="cartClose" type="button" aria-label="Close cart">×</button></div>
+    <div class="cart-body" id="cartBody"></div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkoutBackdrop">
+    <section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="modal-close" id="checkoutClose" type="button" aria-label="Close checkout">×</button>
+      <div id="checkoutContent">
+        <p class="eyebrow"><span></span>Complete your order</p><h2 id="checkoutTitle">Delivery details</h2>
+        <form class="checkout-form" id="checkoutForm">
+          <label>Full name<input name="name" autocomplete="name" required placeholder="Your name"></label>
+          <label>Mobile number<input name="phone" inputmode="tel" pattern="[0-9]{10}" autocomplete="tel" required placeholder="10-digit mobile number"></label>
+          <label>Delivery address<textarea name="address" autocomplete="street-address" required rows="3" placeholder="House no., street and nearby landmark"></textarea></label>
+          <fieldset><legend>Payment</legend><label><input type="radio" name="payment" value="Cash on delivery" checked> Cash on delivery</label><label><input type="radio" name="payment" value="UPI on delivery"> UPI on delivery</label></fieldset>
+          <div class="modal-total"><span>Payable amount</span><strong id="checkoutTotal">₹0</strong></div>
+          <button class="checkout-button" type="submit">Place order request →</button>
+          <small>Demo checkout stores the order only on this device. Connect a backend before accepting live orders.</small>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <button class="mobile-cart" id="mobileCart" type="button"><span id="mobileCount">0 items</span><b id="mobileTotal">View cart • ₹0</b></button>
+  <script src="app.js"></script>
+</body>
+</html>
